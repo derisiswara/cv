@@ -135,12 +135,12 @@
 
 #entry("Sep 2021 – Aug 2024")[
   *M.Sc. in Statistics and Data Science* \
-  IPB University, Bogor, Indonesia \
+  IPB University, Bogor, Indonesia · _Fully funded by Jabar Future Leaders Scholarship (JFLS)_ \
   _Thesis:_ Stock Market Early Warning using Deep Learning
 ]
 
 #entry("Sep 2016 – Aug 2020")[
-  *B.Econ. in Islamic Economics* \
+  *B.Econ. in Islamic Economics* (_Cum Laude_) \
   IPB University, Bogor, Indonesia \
   _Thesis:_ Stock Market Integration using the ARDL Approach
 ]
@@ -265,9 +265,15 @@ Applied Econometrics · Causal Inference & Policy Evaluation · Macroeconomic & 
 ]
 
 #entry("Feb – Aug 2022")[
-  *Junior Data Analyst*, Customer Classification and Sectoral Credit Risk Mapping Study \
+  *Researcher*, APEC Project `SCSC 08 2020T`: Capacity Building of Smart City Standards in the APEC Region \
+  _Institution:_ APEC & National Standardization Research \
+  Conducted empirical Smart City standards assessment across four major Indonesian cities in dealing with the COVID-19 pandemic.
+]
+
+#entry("Dec 2021 – Aug 2022")[
+  *Junior Data Analyst*, Customer Classification & Sectoral Credit Risk Mapping Study \
   _Institution:_ IPB University and PT Pegadaian \
-  Built a logistic default prediction model (85% accuracy on 50K+ records), GARCH risk forecasts, and provincial sectoral typology clustering.
+  Built a logistic probability-of-default model (85% accuracy on 50K+ records), GARCH risk forecasts, and regional non-pawned sectoral mapping across Pegadaian offices.
 ]
 
 #entry("2022")[
@@ -275,14 +281,16 @@ Applied Econometrics · Causal Inference & Policy Evaluation · Macroeconomic & 
   Analyzed Diebold-Yilmaz volatility spillovers between Indonesian green, conventional, and global equity indices; contributed quantitative analysis to regional development studies (Depok & South Kalimantan).
 ]
 
-#entry("2021")[
-  *Researcher*, Warehouse Receipt System (SRG) Feasibility Studies: Chili and Tobacco \
-  Conducted financial, price-management, and socio-economic feasibility analyses for commodity storage and market stabilization under the Indonesian Warehouse Receipt System.
+#entry("Feb – Dec 2021")[
+  *Researcher*, Warehouse Receipt System (SRG) Eligibility Studies: Chili & Tobacco \
+  _Institution:_ BAPPEBTI (Commodity Futures Trading Regulatory Agency), Ministry of Trade \
+  Conducted financial, price-management, and socio-economic eligibility assessments for chili (Feb–Apr 2021) and tobacco (Oct–Dec 2021) under Indonesia’s Warehouse Receipt System.
 ]
 
-#entry("2021")[
-  *Researcher & Data Analyst*, YESS Rural Youth Survey & Baseline DID Impact Assessment \
-  Managed data processing for a four-regency agricultural youth survey (Cianjur, Subang, Sukabumi, Tasikmalaya) and conducted Difference-in-Differences baseline impact assessment for farmer groups in East Lombok.
+#entry("Jul – Nov 2020")[
+  *Supervisor & Research Assistant*, Baseline Survey of the YESS Programme & DID Impact Assessment \
+  _Institution:_ Ministry of Agriculture (BPPSDMP) & IFAD (United Nations) \
+  Supervised field data collection and processing across four West Java regencies (Cianjur, Subang, Sukabumi, Tasikmalaya) and contributed to Difference-in-Differences baseline impact assessment (East Lombok).
 ]
 
 #entry("2020 – 2021")[
@@ -307,8 +315,8 @@ Applied Econometrics · Causal Inference & Policy Evaluation · Macroeconomic & 
   *Trainer & Speaker*, _Workshop RStudio 2025: Peningkatan Research Quality dengan RStudio_ (Jambi) & _Pengantar Quarto_ (Komunitas BelajaR).
 ]
 
-#entry("Feb 2025")[
-  *Speaker*, _Studi Anomali dan Analisis Outlier Data Perbankan_, Bank Indonesia (30+ participants).
+#entry("Jun 2024 & Feb 2025")[
+  *Speaker*, Bank Indonesia Knowledge Sharing: _Formulating Fairness Formula for LBUT Payment Systems & Financial Services Data_ (Lombok, Jun 2024) & _Outlier Analysis in Banking Report Data_ (Feb 2025).
 ]
 
 #entry("Oct 2022")[
@@ -394,16 +402,20 @@ Applied Econometrics · Causal Inference & Policy Evaluation · Macroeconomic & 
 // ============================================================================
 #sec("Honors, Awards & Scholarships")
 
-#entry("2021")[
-  *Jabar Future Leaders Scholarship (JFLS)* — Provincial Government of West Java graduate study scholarship.
+#entry("2021 – 2024")[
+  *Jabar Future Leaders Scholarship (JFLS)* — Fully funded graduate study scholarship, Provincial Government of West Java.
 ]
 
-#entry("Aug 2020")[
-  *Oral Presenter*, 12th International Conference on Islamic Economics and Finance (ICIEF).
+#entry("14–20 Jun 2020")[
+  *Oral Presenter*, _12th International Conference on Islamic Economics and Finance (ICIEF)_, Istanbul Sabahattin Zaim University (IZU, Istanbul, Turkey), jointly organized with IRTI–Islamic Development Bank (IsDB) & IAIE.
 ]
 
-#entry("2018 – 2020")[
-  *1st Place National Academic Competitions* — Paper Semesta, Paper UMY, Business Plan Universitas Padjadjaran, National Essay Book Fair, and SEO Competition.
+#entry("2019")[
+  *Best Paper Award*, _International Islamic Economics Conference_, International Islamic University Malaysia (IIUM), Malaysia.
+]
+
+#entry("2018 – 2019")[
+  *8× 1st Place National Academic Competitions & Ministry Grants* — Paper Competitions (UMY, UIN Raden Intan Lampung, SPACE UP Pertamina Univ., Semesta Djuanda Univ.), Business Plan (Unpad, EYBI-C IPB), Essay (IPB Book Fair), SEO IPB, plus KBMI (2019) & PKM (2018) Ministry Grant Awardee.
 ]
 
 // ============================================================================
