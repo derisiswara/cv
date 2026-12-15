@@ -132,12 +132,12 @@
 
 #entry("Sep 2021 – Agu 2024")[
   *Magister Sains (M.Si. / M.Sc.) Statistika dan Sains Data* \
-  IPB University, Bogor, Indonesia \
+  IPB University, Bogor, Indonesia · _Beasiswa Penuh Jabar Future Leaders Scholarship (JFLS)_ \
   _Tesis:_ Stock Market Early Warning using Deep Learning
 ]
 
 #entry("Sep 2016 – Agu 2020")[
-  *Sarjana Ekonomi (S.E. / B.Econ.) Ilmu Ekonomi Syariah* \
+  *Sarjana Ekonomi (S.E. / B.Econ.) Ilmu Ekonomi Syariah* (_Cum Laude_) \
   IPB University, Bogor, Indonesia \
   _Skripsi:_ Stock Market Integration using the ARDL Approach
 ]
@@ -261,9 +261,15 @@ Ekonometrika Terapan · Inferensi Kausal & Evaluasi Dampak Kebijakan · Deret Wa
 ]
 
 #entry("Feb – Agu 2022")[
-  *Junior Data Analyst*, Kajian Klasifikasi Nasabah dan Pemetaan Sektor Risiko Kredit \
+  *Peneliti*, _APEC Project `SCSC 08 2020T`: Capacity Building of Smart City Standards in the APEC Region_ \
+  _Lembaga:_ APEC & Kajian Standardisasi Nasional \
+  Melakukan asesmen empiris standar _Smart City_ pada empat kota besar di Indonesia dalam merespons pandemi COVID-19.
+]
+
+#entry("Des 2021 – Agu 2022")[
+  *Junior Data Analyst*, Kajian Klasifikasi Nasabah & Pemetaan Sektor Risiko Kredit \
   _Lembaga:_ IPB University dan PT Pegadaian \
-  Mengembangkan model prediksi gagal bayar berbasis regresi logistik (akurasi 85% pada 50.000+ data), peramalan risiko GARCH, dan tipologi klaster sektoral antarprovinsi.
+  Mengembangkan model prediksi gagal bayar berbasis regresi logistik (akurasi 85% pada 50.000+ data), peramalan risiko GARCH, dan pemetaan sektor non-gadai antar kantor wilayah.
 ]
 
 #entry("2022")[
@@ -271,14 +277,16 @@ Ekonometrika Terapan · Inferensi Kausal & Evaluasi Dampak Kebijakan · Deret Wa
   Menganalisis _spillover_ volatilitas Diebold-Yilmaz antara indeks saham hijau, konvensional, dan global; berkontribusi pada kajian pembangunan ekonomi daerah (Kota Depok dan Kalimantan Selatan).
 ]
 
-#entry("2021")[
+#entry("Feb – Des 2021")[
   *Peneliti*, Kajian Kelayakan Sistem Resi Gudang (SRG) Komoditas Cabai dan Tembakau \
-  Melakukan analisis finansial, manajemen harga, dan kelayakan sosial-ekonomi pemanfaatan Sistem Resi Gudang untuk stabilisasi komoditas pertanian.
+  _Lembaga:_ BAPPEBTI, Kementerian Perdagangan \
+  Melakukan kajian finansial, manajemen harga, dan kelayakan sosial-ekonomi komoditas cabai (Feb–Apr 2021) dan tembakau (Okt–Des 2021) untuk Sistem Resi Gudang nasional.
 ]
 
-#entry("2021")[
-  *Peneliti & Analis Data*, Survei YESS Petani Muda & Evaluasi Dampak _Baseline_ DID \
-  Mengelola pengolahan data survei di empat kabupaten Jawa Barat (Cianjur, Subang, Sukabumi, Tasikmalaya) serta melakukan analisis _Difference-in-Differences_ petani perlakuan dan kontrol di Lombok Timur.
+#entry("Jul – Nov 2020")[
+  *Supervisor & Asisten Peneliti*, Survei _Baseline_ Program YESS & Evaluasi Dampak DID \
+  _Lembaga:_ Kementerian Pertanian (BPPSDMP) & IFAD (PBB) \
+  Mensupervisi survei di empat kabupaten Jawa Barat (Cianjur, Subang, Sukabumi, Tasikmalaya) serta berkontribusi pada analisis _Difference-in-Differences_ petani di Lombok Timur.
 ]
 
 #entry("2020 – 2021")[
@@ -303,8 +311,8 @@ Ekonometrika Terapan · Inferensi Kausal & Evaluasi Dampak Kebijakan · Deret Wa
   *Narasumber*, _Workshop RStudio 2025: Peningkatan Research Quality dengan RStudio_ (Jambi) & _Pengantar Quarto_ (Komunitas BelajaR).
 ]
 
-#entry("Feb 2025")[
-  *Pemateri*, _Studi Anomali dan Analisis Outlier Data Perbankan_, Bank Indonesia (30+ peserta).
+#entry("Jun 2024 & Feb 2025")[
+  *Pemateri*, Bank Indonesia Knowledge Sharing: _Formulasi Kewajaran Data LBUT Sistem Pembayaran & Jasa Keuangan_ (Lombok, Jun 2024) & _Studi Anomali dan Analisis Outlier Data Perbankan_ (Feb 2025).
 ]
 
 #entry("Okt 2022")[
@@ -390,16 +398,20 @@ Ekonometrika Terapan · Inferensi Kausal & Evaluasi Dampak Kebijakan · Deret Wa
 // ============================================================================
 #sec("Penghargaan & Beasiswa")
 
-#entry("2021")[
-  *Jabar Future Leaders Scholarship (JFLS)* — Beasiswa Pascasarjana Pemerintah Provinsi Jawa Barat.
+#entry("2021 – 2024")[
+  *Jabar Future Leaders Scholarship (JFLS)* — Beasiswa Penuh Pascasarjana Pemerintah Provinsi Jawa Barat.
 ]
 
-#entry("Agu 2020")[
-  *Oral Presenter*, _12th International Conference on Islamic Economics and Finance (ICIEF)_.
+#entry("14–20 Jun 2020")[
+  *Oral Presenter*, _12th International Conference on Islamic Economics and Finance (ICIEF)_, Istanbul Sabahattin Zaim University (IZU, Istanbul, Turki), kerja sama IRTI–Islamic Development Bank (IsDB) & IAIE.
 ]
 
-#entry("2018 – 2020")[
-  *Juara 1 Berbagai Kompetisi Akademik Nasional* — Lomba Karya Tulis Ilmiah Semesta, Lomba Paper UMY, Business Plan Universitas Padjadjaran, Lomba Esai Book Fair, dan Kompetisi SEO.
+#entry("2019")[
+  *Best Paper Award*, _International Islamic Economics Conference_, International Islamic University Malaysia (IIUM), Malaysia.
+]
+
+#entry("2018 – 2019")[
+  *8× Juara 1 Kompetisi Akademik Nasional & Penerima Hibah Kementerian* — Lomba Karya Tulis/Paper (UMY, UIN Raden Intan Lampung, SPACE UP Univ. Pertamina, Semesta Univ. Djuanda), Business Plan (Unpad, EYBI-C IPB), Esai (IPB Book Fair), SEO IPB, serta penerima hibah KBMI (2019) & PKM (2018).
 ]
 
 // ============================================================================
